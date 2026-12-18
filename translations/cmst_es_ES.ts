@@ -380,7 +380,7 @@
     <message>
         <location filename="../apps/cmstapp/code/control_box/ui/controlbox.ui" line="118"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;This checkbox controls the global setting for switching all radios on or off. When checked all radios are powered down.&lt;/p&gt;&lt;p&gt;When the system is In offline mode it is possible to turn individual devices back on. When leaving offline mode the individual policy of each device determines if the radio is turned back on or not.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Esta casilla controla la configuración global para conmutar el encendido y apagado de todas las radios. Cuando está marcada, todas las radios están apagadas.&lt;/p&gt;&lt;p&gt;Cuando el sistema no está en modo Conectado, se pueden encender dispositivos indivitualmente. Al salir del modo sin conexión, la política individual de cada dispositivo determina si la radio se vuelve a encender o no.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Esta casilla controla la configuración global para conmutar el encendido y apagado de todas las radios. Cuando está marcada, todas las radios están apagadas.&lt;/p&gt;&lt;p&gt;Cuando el sistema está en modo sin conexión, se pueden encender dispositivos individualmente. Al salir del modo sin conexión, la política individual de cada dispositivo determina si la radio se vuelve a encender o no.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <location filename="../apps/cmstapp/code/control_box/ui/controlbox.ui" line="121"/>
@@ -1192,12 +1192,12 @@
     <message>
         <location filename="../apps/cmstapp/code/control_box/ui/controlbox.ui" line="1219"/>
         <source>Hide Tray Icon Unless Needed</source>
-        <translation>Ocultar el icono de la bandeja si es necesario</translation>
+        <translation>Ocultar el icono de la bandeja a menos que sea necesario</translation>
     </message>
     <message>
         <location filename="../apps/cmstapp/code/control_box/ui/controlbox.ui" line="1226"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;If checked the CMST icon will be hidden in the system tray. CMST is still running even if the icon is hidden.&lt;/p&gt;&lt;p&gt;If CMST is minimized while the icon is hiddden you will need to start another instance CMST to get the interface back. This second instance will restore interface from the first instance and then immediately abort. &lt;/p&gt;&lt;p&gt;If CMST is minimized while the tray icon is visible then simply clicking the tray icon will restore the interface. &lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Si se activa, el icono de CMST estará oculto en la bandeja del sistema. CMST seguirá funcionando incluso si el icono está oculto.&lt;/p&gt;&lt;p&gt;Si CMST se minimiza mientras el icono está oculto, necesitará iniciar otra llamada a CMST para volver a la interfaz de usuario. Esta segunda llamada recuperará el interfaz de la primera llamada y se auto-cancelará inmediatamente. &lt;/p&gt;&lt;p&gt;Si CMST es minimizado mientras el icono está visible, entonces haciendo clic en el icono de la bandeja restaurará la interfaz. &lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Si se activa, el icono de CMST estará oculto en la bandeja del sistema. CMST seguirá funcionando incluso si el icono está oculto.&lt;/p&gt;&lt;p&gt;Si CMST se minimiza mientras el icono está oculto, necesitará iniciar otra instancia de CMST para volver a la interfaz de usuario. Esta segunda instancia recuperará la interfaz de la primera instancia y se auto-cancelará inmediatamente. &lt;/p&gt;&lt;p&gt;Si CMST se minimiza mientras el icono de la bandeja es visible, entonces haciendo clic en el icono de la bandeja restaurará la interfaz. &lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <location filename="../apps/cmstapp/code/control_box/ui/controlbox.ui" line="1377"/>
@@ -2274,7 +2274,7 @@ p, li { white-space: pre-wrap; }
     <message>
         <location filename="../apps/cmstapp/code/control_box/controlbox.cpp" line="3081"/>
         <source>There was an error reading or parsing the reply from method connman.Manager.GetTechnologies.&lt;br&gt;&lt;br&gt;Some portion of %1 may still be functional.</source>
-        <translation>Ha habido un error al leer o analizar la respuesta del método connman.Manager.GetTechnologiees.&lt;br&gt;&lt;br&gt;Alguna parte de %1 puede aún ser funcional.</translation>
+        <translation>Ha habido un error al leer o analizar la respuesta del método connman.Manager.GetTechnologies.&lt;br&gt;&lt;br&gt;Alguna parte de %1 puede seguir siendo funcional.</translation>
     </message>
     <message>
         <location filename="../apps/cmstapp/code/control_box/controlbox.cpp" line="3084"/>
@@ -2526,7 +2526,7 @@ p, li { white-space: pre-wrap; }
     <message>
         <location filename="../apps/cmstapp/code/peditor/ui/peditor.ui" line="73"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;The list of manually configured domain name servers. Some cellular networks don&apos;t provide correct name servers and this allows for an override.&lt;/p&gt;&lt;p&gt;This array is sorted by priority and the first entry in the list represents the nameserver with the highest priority.&lt;/p&gt;&lt;p&gt;When using manual configuration and no global nameservers are configured, then it is useful to configure this setting.&lt;/p&gt;&lt;p&gt;Enter one or more IP addresses. Separate each address you enter by a comma, semi-colon, vertical bar, or by white space.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Lista de servidores de dominio configurados manualmente. Algunas redes móviles no proporcionar nombres correctos de servidores y esto permite una anulación.&lt;/p&gt;&lt;p&gt;Este conjunto está ordenado por prioridad y la primera entrada representa el servidor con la prioridad más alta.&lt;/p&gt;&lt;p&gt;Cuando se usa configuración manual y no hay servidores globales configurados, entonces es conveniente usar esta parametrización. &lt;/p&gt;&lt;p&gt;Introduzca una o más direcciones IP. Separe cada dirección introducida con una coma, punto y coma, barra vertical, o espacio en blanco.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Lista de servidores de nombres de dominio configurados manualmente. Algunas redes móviles no proporcionan nombres de servidores correctos y esto permite una anulación.&lt;/p&gt;&lt;p&gt;Este conjunto está ordenado por prioridad y la primera entrada representa el servidor con la prioridad más alta.&lt;/p&gt;&lt;p&gt;Cuando se usa configuración manual y no hay servidores globales configurados, entonces es conveniente usar esta parametrización. &lt;/p&gt;&lt;p&gt;Introduzca una o más direcciones IP. Separe cada dirección introducida con una coma, punto y coma, barra vertical, o espacio en blanco.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <location filename="../apps/cmstapp/code/peditor/ui/peditor.ui" line="111"/>
@@ -3101,7 +3101,7 @@ p, li { white-space: pre-wrap; }
     <message>
         <location filename="../apps/cmstapp/code/provisioning/prov_ed.cpp" line="207"/>
         <source>File path to the Client Private Key File</source>
-        <translation>Ruta de archivo al archivo de clave privada de cliente</translation>
+        <translation>Ruta de archivo al archivo de clave privada del cliente</translation>
     </message>
     <message>
         <location filename="../apps/cmstapp/code/provisioning/prov_ed.cpp" line="212"/>
@@ -3156,7 +3156,7 @@ p, li { white-space: pre-wrap; }
     <message>
         <location filename="../apps/cmstapp/code/provisioning/prov_ed.cpp" line="246"/>
         <source>A fully qualified domain name used as a full match requirement for the authentication server</source>
-        <translation>Un nombre de dominio completamente cualificado usado como requisito de emparejamiento completo por el servidor de autentificación</translation>
+        <translation>Un nombre de dominio completamente cualificado usado como requisito de emparejamiento completo por el servidor de autenticación</translation>
     </message>
     <message>
         <location filename="../apps/cmstapp/code/provisioning/prov_ed.cpp" line="247"/>
@@ -4010,7 +4010,7 @@ p, li { white-space: pre-wrap; }
     <message>
         <location filename="../apps/cmstapp/code/vpn_agent/ui/vpnagent.ui" line="228"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Second factor password for authentication.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Contraseña de segundo factor de autenticación&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Contraseña de segundo factor de autenticación.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <location filename="../apps/cmstapp/code/vpn_agent/ui/vpnagent.ui" line="235"/>
@@ -4188,7 +4188,7 @@ p, li { white-space: pre-wrap; }
     <message>
         <location filename="../apps/cmstapp/code/vpn_create/ui/vpn_create.ui" line="180"/>
         <source>Server Certificate</source>
-        <translation>Servidor de Certificado</translation>
+        <translation>Certificado del servidor</translation>
     </message>
     <message>
         <location filename="../apps/cmstapp/code/vpn_create/ui/vpn_create.ui" line="187"/>
@@ -4906,7 +4906,7 @@ Predeterminada: Cisco Systems VPN Client 0.5.3:Linux</translation>
     <message>
         <location filename="../apps/cmstapp/code/vpn_create/ui/vpn_create.ui" line="1298"/>
         <source>Maximum bandwidth to use.</source>
-        <translation>Usó máximo de ancho de banda.</translation>
+        <translation>Ancho de banda máximo a usar.</translation>
     </message>
     <message>
         <location filename="../apps/cmstapp/code/vpn_create/ui/vpn_create.ui" line="1308"/>
@@ -6198,7 +6198,7 @@ que el par no está ya conectado.</translation>
     <message>
         <location filename="../apps/cmstapp/code/vpn_prov_ed/ui/vpn_prov_editor.ui" line="666"/>
         <source>NAT-Traversal method to employ.</source>
-        <translation>NAT - Método transversal a emplear.</translation>
+        <translation>Método de cruce de NAT a emplear.</translation>
     </message>
     <message>
         <location filename="../apps/cmstapp/code/vpn_prov_ed/ui/vpn_prov_editor.ui" line="674"/>
@@ -6571,7 +6571,7 @@ que el par no está ya conectado.</translation>
     <message>
         <location filename="../apps/cmstapp/code/main.cpp" line="109"/>
         <source>Scale program artwork for high DPI monitors.</source>
-        <translation>Escalar arte gráfico del programa para monitores de alta resolución en DPI</translation>
+        <translation>Escalar arte gráfico del programa para monitores de alta resolución en DPI.</translation>
     </message>
     <message>
         <location filename="../apps/cmstapp/code/main.cpp" line="110"/>
